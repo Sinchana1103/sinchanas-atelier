@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>SINCHANA'S ATELIER</title>
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/"}}</script>
+</head><body>
+<canvas id="game"></canvas><div id="fade"></div><div id="grain"></div>
+<div id="loading">Entering the atelier… <span id="pct">0%</span></div>
+
+<section id="title" hidden>
+  <div class="vignette"></div>
+  <div class="heading"><h1>SINCHANA'S ATELIER</h1><p class="roles">GAME DEVELOPER <i>|</i> 3D DESIGNER <i>|</i> ARTIST</p></div>
+  <nav class="stone" aria-label="Main menu">
+    <svg class="runes" viewBox="0 0 340 560" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#bff7e6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".5"><path d="M0 -7V7M0 -2L5 -7M0 2L5 -7" transform="translate(48.6 113.4) rotate(295) scale(.9)"/><path d="M-4 -7V7M-4 -7L4 0L-4 7" transform="translate(63.0 89.4) rotate(307) scale(.9)"/><path d="M0 -7V7M-5 -3H5" transform="translate(82.1 68.9) rotate(319) scale(.9)"/><path d="M-5 -7L5 7M5 -7L-5 7" transform="translate(105.0 52.8) rotate(331) scale(.9)"/><path d="M-4 7L0 -7L4 7M-3 2H3" transform="translate(130.8 41.9) rotate(343) scale(.9)"/><path d="M-5 0H5M0 -7V7M-4 -5L4 5" transform="translate(158.3 36.5) rotate(355) scale(.9)"/><path d="M-4 -7H4L-4 7H4" transform="translate(186.3 37.0) rotate(367) scale(.9)"/><path d="M0 -7V7M0 -2L5 -7M0 2L5 -7" transform="translate(213.6 43.3) rotate(379) scale(.9)"/><path d="M-4 -7V7M-4 -7L4 0L-4 7" transform="translate(239.0 55.1) rotate(391) scale(.9)"/><path d="M0 -7V7M-5 -3H5" transform="translate(261.4 72.0) rotate(403) scale(.9)"/><path d="M-5 -7L5 7M5 -7L-5 7" transform="translate(279.8 93.1) rotate(415) scale(.9)"/><path d="M-5 -7L5 7M5 -7L-5 7" transform="translate(24 215)"/><path d="M-4 -7V7M-4 -7L4 0L-4 7" transform="translate(316 215)"/><path d="M-4 7L0 -7L4 7M-3 2H3" transform="translate(24 251)"/><path d="M0 -7V7M-5 -3H5" transform="translate(316 251)"/><path d="M-5 0H5M0 -7V7M-4 -5L4 5" transform="translate(24 287)"/><path d="M-5 -7L5 7M5 -7L-5 7" transform="translate(316 287)"/><path d="M-4 -7H4L-4 7H4" transform="translate(24 323)"/><path d="M-4 7L0 -7L4 7M-3 2H3" transform="translate(316 323)"/><path d="M0 -7V7M0 -2L5 -7M0 2L5 -7" transform="translate(24 359)"/><path d="M-5 0H5M0 -7V7M-4 -5L4 5" transform="translate(316 359)"/><path d="M-4 -7V7M-4 -7L4 0L-4 7" transform="translate(24 395)"/><path d="M-4 -7H4L-4 7H4" transform="translate(316 395)"/><path d="M0 -7V7M-5 -3H5" transform="translate(24 431)"/><path d="M0 -7V7M0 -2L5 -7M0 2L5 -7" transform="translate(316 431)"/><path d="M-5 -7L5 7M5 -7L-5 7" transform="translate(24 467)"/><path d="M-4 -7V7M-4 -7L4 0L-4 7" transform="translate(316 467)"/><path d="M-4 7L0 -7L4 7M-3 2H3" transform="translate(24 503)"/><path d="M0 -7V7M-5 -3H5" transform="translate(316 503)"/><path d="M0 -7V7M0 -2L5 -7M0 2L5 -7" transform="translate(80 534)"/><path d="M-5 -7L5 7M5 -7L-5 7" transform="translate(116 534)"/><path d="M-4 -7H4L-4 7H4" transform="translate(152 534)"/><path d="M0 -7V7M-5 -3H5" transform="translate(188 534)"/><path d="M-5 0H5M0 -7V7M-4 -5L4 5" transform="translate(224 534)"/><path d="M-4 -7V7M-4 -7L4 0L-4 7" transform="translate(260 534)"/><path d="M60 150l10 14-6 16 12 18M280 330l-10 16 8 18M40 470l14-8 6-16" stroke="#1d2a24" stroke-width="1.4" opacity=".7"/></g></svg>
+    <svg class="idol" viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="#c9f3e3" stroke-linecap="round" opacity=".9"><circle cx="60" cy="60" r="54" stroke-width="1.6"/><circle cx="60" cy="60" r="44" stroke-width="1" stroke-dasharray="2 5"/><circle cx="60" cy="60" r="30" stroke-width="1.6"/><path d="M60 14v14M60 92v14M14 60h14M92 60h14" stroke-width="2"/><path d="M60 34l8 18 18 8-18 8-8 18-8-18-18-8 18-8z" stroke-width="1.8"/><circle cx="60" cy="60" r="4" fill="#c9f3e3"/></g></svg>
+    <button data-go="play" class="big">PLAY</button><button data-go="credits">CREDITS</button><button data-go="exit">EXIT</button>
+  </nav>
+</section>
+
+<div id="hud" hidden>
+  <button id="menuBtn" aria-label="Pause">☰ Map</button>
+  <div id="place"></div><div id="toast"></div>
+  <button id="prompt" hidden></button>
+  <div id="stick"><i></i></div>
+  <div id="buttons"><button id="runBtn">Run</button><button id="actBtn">Act</button><button id="jumpBtn">Jump</button></div>
+</div>
+
+<div id="modal" hidden><div class="book"><button id="close" aria-label="Close">✕</button><div id="content"></div></div></div>
+<script type="module" src="js/main.js"></script>
+</body></html>
